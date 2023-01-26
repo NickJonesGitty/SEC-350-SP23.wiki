@@ -10,6 +10,8 @@
 
  &nbsp; _i._ Jump fw01
 
+---
+
 ### _Setting the Hostname_
 
  &nbsp; _ii._ ```set system host-name fw1-nicholas. ```
@@ -17,6 +19,8 @@
 ### Configure, run command, commit, save, exit.
 
 Update the hostname by exiting to the login page and logging in.
+
+---
 
 ## Configuring Interfaces
 
@@ -38,6 +42,8 @@ If they are...
 
 _Confirm that this is all set properly by running_```show interfaces```
 
+---
+
 ## Gateway and DNS Config
 
 Set both the default gateway and DNS to 10.0.17.2 (SEC350-Gateway Firewall)
@@ -56,6 +62,8 @@ _**Set the DNS server:**_
 
 _To test that everything is set up properly you should be able to ping google.com._
 
+---
+
 ## NAT and DNS Forwarding
 
 NAT forwarding allows for other machines going through the firewall using a different network to ping using IP addresses
@@ -73,6 +81,8 @@ set nat source rule 10 translation address masquerade
 ### Commit and Save
 
 To confirm: ```show nat source rule 10```
+
+---
 
 ## DNS Forwarding 
 
