@@ -4,4 +4,10 @@ _**Week 01**_
 
 [Vyos Journal](https://github.com/NickJonesGitty/SEC-350-SP23/wiki/Lab-1.1-VYOS-Routing)
 
+---
+
 _**Week 02**_
+
+[Standardizing on Timezone Journal](https://github.com/NickJonesGitty/SEC-350-SP23/wiki/Lab-2.1-Standardizing-Timezones)
+
+---
