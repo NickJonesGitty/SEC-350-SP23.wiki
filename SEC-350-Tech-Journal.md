@@ -1,3 +1,5 @@
-Welcome to the SEC-350-SP23 wiki! All Tech Journals for each Lab/Week will be located in the "Pages" section within this repository. 
+_**Week 01**_  
+
+[Lab 1.1 Vyos](https://github.com/NickJonesGitty/SEC-350-SP23/wiki/Lab-1.1-VYOS-Routing)
 
 
