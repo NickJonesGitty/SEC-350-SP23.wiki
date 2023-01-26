@@ -8,7 +8,7 @@
 
 ### Configure, command, commit, save, exit. Remember This!!!
 
- &nbsp; _i._ Jump fw01
+ &nbsp; _i._ Jump to fw01
 
 ---
 
