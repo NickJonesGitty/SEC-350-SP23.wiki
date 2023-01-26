@@ -1,4 +1,4 @@
-## Adapter Adjustment/Check
+## Pre-Lab
 
  &nbsp; _i._ We need three network adapters. **Add another network adapter**. By default, there are two.
 
