@@ -1,3 +1,7 @@
-Week 01
+_**Week 01**_
 
-[Syslog](https://github.com/NickJonesGitty/SEC-350-SP23/wiki/Lab-1.1-Syslog)
+[Syslog Journal](https://github.com/NickJonesGitty/SEC-350-SP23/wiki/Lab-1.1-Syslog)
+
+[Vyos Journal](https://github.com/NickJonesGitty/SEC-350-SP23/wiki/Lab-1.1-VYOS-Routing)
+
+_**Week 02**_
