@@ -11,3 +11,5 @@ _**Week 02**_
 [Standardizing on Timezone Journal](https://github.com/NickJonesGitty/SEC-350-SP23/wiki/Lab-2.1-Standardizing-Timezones)
 
 ---
+
+[Syslog Organization](https://github.com/NickJonesGitty/SEC-350-SP23/wiki/Lab-2.2-Syslog-Organization)
