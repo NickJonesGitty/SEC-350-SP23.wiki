@@ -14,7 +14,7 @@ _ii._ We must **re-comment** these lines.
 
 _i._ Create the **custom conf** file with the following contents:
 
-[sec350 conf script](https://raw.githubusercontent.com/gmcyber/sec350-share/main/03-sec350.conf)
+[sec350 conf file](https://raw.githubusercontent.com/gmcyber/sec350-share/main/03-sec350.conf)
 
 _ii._ Make sure you create the file in the ```/etc/rsyslog.d/``` directory. Ex. "filename.conf"
 
