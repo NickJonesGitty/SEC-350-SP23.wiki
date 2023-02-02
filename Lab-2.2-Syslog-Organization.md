@@ -2,3 +2,5 @@
 [SSH Key Based Auth](https://github.com/NickJonesGitty/SEC-350-SP23/wiki/SSH-Key-Authentication)
 
 [VYOS User Password Change](https://github.com/NickJonesGitty/SEC-350-SP23/wiki/VYOS-Password-Change)
+
+[Logging Auth Priv with rsyslog](https://github.com/NickJonesGitty/SEC-350-SP23/wiki/Logging-Auth-Priv)
