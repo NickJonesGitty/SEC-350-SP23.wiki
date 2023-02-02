@@ -12,9 +12,6 @@ _**Week 02**_
 
 [Syslog Organization (2.2)](https://github.com/NickJonesGitty/SEC-350-SP23/wiki/Lab-2.2-Syslog-Organization)
 
-[VYOS User Password Change](https://github.com/NickJonesGitty/SEC-350-SP23/wiki/VYOS-Password-Change)
-
-[SSH Key Based Auth](https://github.com/NickJonesGitty/SEC-350-SP23/wiki/SSH-Key-Authentication)
 
 ---
 
