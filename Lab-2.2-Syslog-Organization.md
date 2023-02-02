@@ -1,9 +1,11 @@
 # Reconfiguring Syslog
 
+_**Make a custom "drop-in" configuration file for syslog**_
+
 
 ---
 
-## Extra Journal Entries
+## Additional Journal Entries
 
 
 [SSH Key Based Auth](https://github.com/NickJonesGitty/SEC-350-SP23/wiki/SSH-Key-Authentication)
