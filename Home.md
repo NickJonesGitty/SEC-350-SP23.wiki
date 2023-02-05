@@ -19,6 +19,6 @@ _**Week 03**_
 
 [FW-MGMT-Configuration-Commands (3.1)](https://github.com/NickJonesGitty/SEC-350-SP23/blob/master/fw-mgmt-config-commands)
 
-[FW01-Configuration-Commands(3.1)](https://github.com/NickJonesGitty/SEC-350-SP23/blob/master/fw01-configuration-commands)
+[FW01-Configuration-Commands (3.1)](https://github.com/NickJonesGitty/SEC-350-SP23/blob/master/fw01-configuration-commands)
 
-[Wazuh(3.2)](https://github.com/NickJonesGitty/SEC-350-SP23/wiki/Lab-3.2-Wazuh)
+[Wazuh (3.2)](https://github.com/NickJonesGitty/SEC-350-SP23/wiki/Lab-3.2-Wazuh)
