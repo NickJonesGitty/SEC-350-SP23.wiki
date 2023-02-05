@@ -17,4 +17,6 @@ _**Week 02**_
 
 _**Week 03**_
 
-[FW-MGMT-ConfigurationCommands](https://github.com/NickJonesGitty/SEC-350-SP23/blob/master/fw-mgmt-config-commands)
+[FW-MGMT-Configuration-Commands](https://github.com/NickJonesGitty/SEC-350-SP23/blob/master/fw-mgmt-config-commands)
+
+[FW01-Configuration-Commands](https://github.com/NickJonesGitty/SEC-350-SP23/blob/master/fw01-configuration-commands)
