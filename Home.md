@@ -22,3 +22,7 @@ _**Week 03**_
 [FW01-Configuration-Commands (3.1)](https://github.com/NickJonesGitty/SEC-350-SP23/blob/master/fw01-configuration-commands)
 
 [Wazuh (3.2)](https://github.com/NickJonesGitty/SEC-350-SP23/wiki/Lab-3.2-Wazuh)
+
+---
+
+_**Week 04**_
