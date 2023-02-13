@@ -27,4 +27,4 @@ _**Week 03**_
 
 _**Week 04**_
 
-[Lab 4.1 - Network Firewalls 1](https://github.com/NickJonesGitty/SEC-350-SP23/wiki/Network-Firewalls-1-(4.1))
+[Network Firewalls 1 (4.1)](https://github.com/NickJonesGitty/SEC-350-SP23/wiki/Network-Firewalls-1-(4.1))
