@@ -1,6 +1,6 @@
 ## Pre-Lab
 
-Wazuh is an **open-source ELK-based SIEM**. It will allow us to get more details on our logs and in general, it will allow for more centralization of logs.
+Wazuh is an **open-source ELK-based SIEM**. Wazuh includes several key features such as log management, intrusion detection, file integrity monitoring, vulnerability assessment, and security incident response. Today, we will be going through the installation, configuration, and usage of wazuh. 
 
 **_Disable syslog_** logging for **both FW01 and web01**
 
