@@ -1,5 +1,3 @@
-# Lab 3.2 Wazuh
-
 ## Pre-Lab
 
 Wazuh is an **open-source ELK-based SIEM**. It will allow us to get more details on our logs and in general, it will allow for more centralization of logs.
@@ -76,7 +74,7 @@ _Share routes to the DMZ:_
 
 Hardwiring - Network Adapter 1 = MGMT
 
-**Netplan** for IP configuration - 
+_**Use Netplan file to configure IP, Gateway, Subnet, and DNS**_
 
 - **IP:** 172.16.200.10/28
 
