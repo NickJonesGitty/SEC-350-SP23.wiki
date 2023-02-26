@@ -31,6 +31,6 @@ _**Week 04**_
 
 ---
 
-_**Week 04**_
+_**Week 05**_
 
 [Project 1: OSQuery](https://github.com/NickJonesGitty/SEC-350-SP23/wiki/Project-1:-OSQuery)
