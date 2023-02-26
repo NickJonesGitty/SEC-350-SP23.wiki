@@ -28,3 +28,8 @@ _**Week 03**_
 _**Week 04**_
 
 [Network Firewalls 1 (4.1)](https://github.com/NickJonesGitty/SEC-350-SP23/wiki/Network-Firewalls-1-(4.1))
+
+---
+
+_**Week 04**_
+
