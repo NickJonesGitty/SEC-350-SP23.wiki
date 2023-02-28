@@ -33,4 +33,10 @@ _**Week 04**_
 
 _**Week 05**_
 
-[OSQuery and Wazuh Integration](https://github.com/NickJonesGitty/SEC-350-SP23/wiki/OSQuery-and-Wazuh-Integration)
+[OSQuery and Wazuh Integration (Project1)](https://github.com/NickJonesGitty/SEC-350-SP23/wiki/OSQuery-and-Wazuh-Integration)
+
+---
+
+_**Week 06**_
+
+[Port Forwarding and Jump Boxes (6.1)](https://github.com/NickJonesGitty/SEC-350-SP23/wiki/Port-Forwarding-and-Jump-Boxes-(6.1))
