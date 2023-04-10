@@ -5,7 +5,7 @@
 - I am utilizing Wireguard VPN.
 
 
-## Setup Traveler
+## Setup Wireguard & Traveler
 
 **_i._** **Install wireguard** on Traveler. Use **chrome** to do this, use the **windows** installer. 
 
